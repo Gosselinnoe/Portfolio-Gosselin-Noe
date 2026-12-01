@@ -1,0 +1,344 @@
+:root {
+    --fond-sombre: #120b1e;
+    --violet-principal: #3f1d5e;
+    --magenta-accent: #a23982;
+    --indigo-popup: #2d325a;
+    --or-accent: #f4d06f;
+    --texte-clair: #f3efe9;
+    --fond-carte: #211333;
+}
+
+body {
+    background-color: var(--fond-sombre);
+    color: var(--texte-clair);
+    margin: 0;
+    font-family: 'Cinzel', 'Segoe UI', serif, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-image:
+        radial-gradient(circle at center, rgba(63, 29, 94, 0.55) 0%, transparent 65%),
+        radial-gradient(rgba(244, 208, 111, 0.14) 1.5px, transparent 1.5px);
+    background-size: 100% 100%, 28px 28px;
+    background-attachment: fixed;
+}
+
+.entete-haut {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(to bottom, #1e0f33, transparent);
+}
+
+.entete-haut h1 {
+    margin: 0;
+    color: var(--or-accent);
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(244, 208, 111, 0.4);
+}
+
+
+.zone-principale {
+    --taille: min(calc(100dvh - 160px), 92vw);
+    --rayon: calc(var(--taille) * 0.37);
+    position: relative;
+    flex: none;
+    width: var(--taille);
+    height: var(--taille);
+    margin: 10px auto;
+    box-sizing: border-box;
+    background-color: var(--violet-principal);
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23f4d06f' stroke-width='2' opacity='0.12'%3E%3Ccircle cx='0' cy='0' r='40'/%3E%3Ccircle cx='80' cy='0' r='40'/%3E%3Ccircle cx='0' cy='80' r='40'/%3E%3Ccircle cx='80' cy='80' r='40'/%3E%3Ccircle cx='40' cy='40' r='40'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E"),
+        repeating-radial-gradient(circle at center, rgba(244, 208, 111, 0.10) 0 2px, transparent 2px 46px);
+    border: 4px solid var(--or-accent);
+    border-radius: 50%;
+    box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.6);
+}
+
+.badge-accueil {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    width: calc(var(--taille) * 0.26);
+    height: calc(var(--taille) * 0.26);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1025;
+    border: 3px dashed var(--or-accent);
+    border-radius: 50%;
+    color: var(--or-accent);
+    font-weight: bold;
+    font-size: clamp(1rem, calc(var(--taille) * 0.035), 1.6rem);
+    cursor: default;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.bouton-navigation {
+    position: absolute;
+    /* placement sur un cercle à partir de l'angle --a */
+    top: calc(50% - var(--rayon) * cos(var(--a)));
+    left: calc(50% + var(--rayon) * sin(var(--a)));
+    translate: -50% -50%;
+    white-space: nowrap;
+    background-color: var(--magenta-accent);
+    color: var(--texte-clair);
+    border: 3px solid var(--or-accent);
+    padding: calc(var(--taille) * 0.03) calc(var(--taille) * 0.05);
+    font-size: clamp(0.8rem, calc(var(--taille) * 0.026), 1.3rem);
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.bouton-navigation:hover {
+    background-color: var(--or-accent);
+    color: var(--fond-sombre);
+    transform: translateY(-4px) scale(1.05);
+}
+
+/* Angle de chaque bouton autour du cercle (0° = haut, sens horaire) */
+.pos-haut-gauche   { --a: 320deg; }
+.pos-haut-droite   { --a: 40deg; }
+.pos-milieu-gauche { --a: 270deg; }
+.pos-milieu-droite { --a: 90deg; }
+.pos-bas-gauche    { --a: 220deg; }
+.pos-bas-droite    { --a: 140deg; }
+
+
+
+
+.bouton-navigation:hover {
+    background-color: var(--or-accent);
+    color: var(--fond-sombre);
+    transform: translateY(-4px) scale(1.05);
+}
+
+.pos-haut-gauche {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    align-self: start;
+}
+
+.pos-haut-droite {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    align-self: start;
+}
+
+.pos-milieu-gauche {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: start;
+    align-self: center;
+}
+
+.pos-milieu-droite {
+    grid-column: 3;
+    grid-row: 2;
+    justify-self: end;
+    align-self: center;
+}
+
+.pos-bas-gauche {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+    align-self: end;
+}
+
+.pos-bas-droite {
+    grid-column: 3;
+    grid-row: 3;
+    justify-self: end;
+    align-self: end;
+}
+
+[popover] {
+    background-color: var(--fond-carte);
+    color: var(--texte-clair);
+    padding: 50px;
+    border-radius: 25px;
+    border: 3px solid var(--or-accent);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.9);
+    max-width: 750px;
+    width: 85%;
+    font-size: 1.15rem;
+    opacity: 0;
+    transform: scale(0.85) translateY(20px);
+    transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275), display 0.35s allow-discrete;
+}
+
+[popover]:popover-open {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+}
+
+@starting-style {
+    [popover]:popover-open {
+        opacity: 0;
+        transform: scale(0.85) translateY(20px);
+    }
+}
+
+[popover]::backdrop {
+    background-color: rgba(18, 11, 30, 0);
+    backdrop-filter: blur(0px);
+    transition: background-color 0.35s ease, backdrop-filter 0.35s ease, display 0.35s allow-discrete;
+}
+
+[popover]:popover-open::backdrop {
+    background-color: rgba(18, 11, 30, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+@starting-style {
+    [popover]:popover-open::backdrop {
+        background-color: rgba(18, 11, 30, 0);
+        backdrop-filter: blur(0px);
+    }
+}
+
+[popover] h2 {
+    color: var(--or-accent);
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.fenetre-large {
+    max-width: 1050px;
+    width: 92%;
+}
+
+.bloc-parcours {
+    background-color: var(--indigo-popup);
+    border: 2px solid var(--or-accent);
+    border-radius: 18px;
+    padding: 35px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.etape-parcours {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.cercle-image {
+    width: 90px;
+    height: 90px;
+    background-color: var(--violet-principal);
+    border: 3px solid var(--or-accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: var(--or-accent);
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.cercle-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texte-etape h2 {
+    margin-bottom: 10px;
+}
+
+.texte-etape p {
+    margin: 6px 0;
+}
+
+[popover] input, [popover] textarea {
+    background-color: var(--indigo-popup);
+    color: var(--texte-clair);
+    border: 2px solid var(--or-accent);
+    border-radius: 10px;
+    padding: 15px;
+    width: 100%;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    font-size: 1.05rem;
+}
+
+.bouton-envoyer {
+    background-color: var(--or-accent);
+    color: var(--fond-sombre);
+    border: none;
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.bouton-envoyer:hover {
+    transform: scale(1.05);
+}
+
+.pied-page {
+    text-align: center;
+    padding: 15px;
+}
+
+.pied-page a {
+    color: var(--or-accent);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.pied-page a:hover {
+    text-decoration: underline;
+}
+
+.grille-competences {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.carte-competence {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 10px;
+    background-color: var(--indigo-popup);
+    border: 2px solid var(--or-accent);
+    border-radius: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carte-competence:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.carte-competence img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.carte-competence span {
+    color: var(--or-accent);
+    font-weight: bold;
+    font-size: 1rem;
+}

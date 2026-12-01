@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <title>Portfolio Gosselin Noé</title>
+        <meta charset="UTF-8" /> 
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="entete-haut">
+            <h1>Gosselin Noé</h1>
+        </header>
+
+        <main class="zone-principale">
+            <div class="badge-accueil">
+                <span>Accueil</span>
+            </div>
+
+            <button class="bouton-navigation pos-haut-gauche" popovertarget="fenetre-contact">Contact</button>
+            <button class="bouton-navigation pos-haut-droite" popovertarget="fenetre-presentation">Présentation</button>
+            <button class="bouton-navigation pos-milieu-gauche" popovertarget="fenetre-competences">Compétences</button>
+            <button class="bouton-navigation pos-milieu-droite" popovertarget="fenetre-projets">Projets</button>
+            <button class="bouton-navigation pos-bas-gauche" popovertarget="fenetre-parcours">Parcours</button>
+            <button class="bouton-navigation pos-bas-droite" popovertarget="fenetre-veille">Veille Technologique</button>
+
+            <div id="fenetre-contact" popover>
+                <h2>Me contacter</h2>
+                <p>Entrez vos informations ainsi que votre message.</p>
+                <label for="champ-nom">Nom :</label>
+                <input type="text" placeholder="Dupont" id="champ-nom" name="nom" maxlength="20">
+                <label for="champ-email">Mail :</label>
+                <input type="email" placeholder="Dupont@gmail.com" id="champ-email" name="email">
+                <label for="champ-message">Message :</label>
+                <textarea id="champ-message" name="message" rows="5"></textarea> 
+                <button type="submit" class="bouton-envoyer">Envoyer</button>
+            </div>
+
+            <div id="fenetre-presentation" popover>
+                <h2>Présentation</h2>
+                <h3>Qui suis je ?</h3>
+                <p>Gosselin, Noé, BTS SIO, Option SLAM, devenir un futur développeur web</p>
+                <h3>Pourquoi BTS SIO ?</h3>
+                <p>Au lycée, la spécialité NSI m'a fait découvrir le développement web et la programmation en Python. J'y ai réalisé plusieurs projets, comme un programme qui supprime les fonds verts, et j'ai pris beaucoup de plaisir à transformer une idée en quelque chose qui fonctionne.</p>
+                <p>Cette matière m'a énormément intéressé et j'ai rapidement eu envie d'en savoir plus. J'ai donc choisi le BTS SIO, option SLAM, pour approfondir la programmation, apprendre à concevoir des applications complètes et me former au métier de développeur web.</p>
+
+                <h3>Mes passions dans la vie</h3>
+
+            <p><strong>Randonnée :</strong> j'aime marcher en pleine nature, et je choisis souvent mes lieux de vacances en fonction des sentiers : les Ardennes, les Vosges, et d'autres régions à découvrir.</p>
+
+            <p><strong>Modélisation 3D et dessin :</strong> j'utilise Blender pour créer des modèles en 3D, et je dessine un peu à côté. J'aime donner forme à mes idées, que ce soit sur écran ou sur papier.</p>
+
+            <p><strong>Jeux vidéo :</strong> grand fan de jeux vidéo, en particulier des jeux indépendants. C'est en grande partie ce qui m'a donné envie de me lancer dans la programmation, et donc de choisir le BTS SIO.</p>
+
+            <p><strong>Bricolage créatif :</strong> j'aime fabriquer des objets de mes mains. J'ai par exemple réalisé un masque en mousse, recouvert d'un tissu doux que j'ai cousu moi-même. C'est un mélange d'artisanat et de bricolage, où je cherche toujours comment obtenir le meilleur rendu.</p>
+
+            <p><strong>Électronique et informatique :</strong> je démonte des appareils électroniques, répare des téléphones, remplace des composants dans mon ordinateur, et je n'ai pas peur d'explorer le BIOS. J'aime comprendre comment les machines fonctionnent de l'intérieur.</p>
+
+            <p><strong>Manga :</strong> je suis aussi fan de JoJo's Bizarre Adventure.</p>
+            </div>
+
+            <div id="fenetre-projets" popover>
+                <h2>Projets</h2>
+                <p>Découvrez mes réalisations ici.</p>
+                <h3>Programme qui enlève les fonds verts</h3>
+                <img src ="python.png" alt ="python-logo" title="python" width="150" height="150" >
+                <a href="https://github.com/Gosselinnoe/Python-Fond-Vert-Projet">Lien Github vers mon projet</a>
+            </div>
+
+            <div id="fenetre-parcours" popover class="fenetre-large">
+                <h2>Mon Parcours</h2>
+
+                <div class="bloc-parcours">
+                    <div class="etape-parcours">
+                        <div class="cercle-image">
+                            <img src="EugeneThomas.jpg" alt="Lycée Eugène Thomas">
+                        </div>
+                        <div class="texte-etape">
+                            <h2>Lycée Eugène Thomas</h2>
+                            <p>Baccalauréat Général, Spécialité Math, Numérique et science informatique, Option Math expertes</p>
+                            <p>Certificat PIX avec plus de 487</p>
+                        </div>
+                    </div>
+
+                    <div class="etape-parcours">
+                        <div class="cercle-image">
+                            <img src="Dampierre.jpg".jpg" alt="Lycée Dampierre">
+                        </div>
+                        <div class="texte-etape">
+                            <h2>Études supérieures au lycée Dampierre</h2>
+                            <p>Actuellement en formation BTS SIO, option SLAM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="fenetre-competences" popover>
+                <h2>Compétences</h2>
+
+                <div class="grille-competences">
+                    <div class="carte-competence">
+                        <img src="python.png" alt="Logo Python" title="Python">
+                        <span>Python</span>
+                    </div>
+                    <div class="carte-competence">
+                        <img src="JAVA2.jpg" alt="Logo Java" title="Java">
+                        <span>Java</span>
+                    </div>
+                    <div class="carte-competence">
+                        <img src="JS2.jpg" alt="Logo JavaScript" title="JavaScript">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="carte-competence">
+                        <img src="html-logo.png" alt="Logo HTML" title="HTML">
+                        <span>HTML</span>
+                    </div>
+                    <div class="carte-competence">
+                        <img src="CSS2.jpg" alt="Logo CSS" title="CSS">
+                        <span>CSS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="fenetre-veille" popover>
+                <h2>Veille Technologique</h2>
+                <h1>Les frameworks web modernes</h1>
+                <h3>Qu'es ce qu'une framework ?</h3>
+
+                <p>Un framework web est un ensemble d'outils, de bibliothèques et de règles d'architecture qui sert 
+                    de fondation pour créer un site ou une application web. Plutôt que de tout coder à partir de zéro, 
+                    le développeur s'appuie sur ce cadre pour gérer les tâches courantes (comme le routage, la sécurité, 
+                    la gestion des données ou l'affichage des interfaces).</p>
+                    
+                <p>Aujourd'hui, on parle de frameworks web modernes pour désigner une nouvelle génération d'outils 
+                    (comme Next.js, SvelteKit, Astro ou Laravel) qui répondent aux enjeux actuels du web : rapidité d'affichage,
+                    optimisation pour les moteurs de recherche (SEO), expérience utilisateur fluide et déploiement simplifié.</p>
+
+                <h3>Pourquoi choisir ce sujet en veille technologique ?</h3>
+
+                <p>Je veux devenir développeur web, et les frameworks sont les outils que j'utiliserai le plus. Ils évoluent vite, donc les suivre me permet de rester à jour.</p>
+            </div>
+        </main>
+
+        <footer class="pied-page">
+            <a href="CV_Noe_Gosselin.pdf" target="_blank" rel="noopener noreferrer" class="bouton-pdf">Voir mon CV</a>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
