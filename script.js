@@ -26,3 +26,26 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 });
+
+const formulaire = document.getElementById("formulaire-contact");
+const statut = document.getElementById("statut-formulaire");
+
+formulaire.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    statut.textContent = "Envoi en cours...";
+    try {
+        const reponse = await fetch(formulaire.action, {
+            method: "POST",
+            body: new FormData(formulaire),
+            headers: { Accept: "application/json" }
+        });
+        if (reponse.ok) {
+            statut.textContent = "Merci ! Votre message a bien été envoyé.";
+            formulaire.reset();
+        } else {
+            statut.textContent = "Une erreur est survenue, veuillez réessayer.";
+        }
+    } catch (erreur) {
+        statut.textContent = "Impossible d'envoyer le message, vérifiez votre connexion.";
+    }
+});

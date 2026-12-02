@@ -23,24 +23,41 @@
             <button class="bouton-navigation pos-bas-droite" popovertarget="fenetre-veille">Veille Technologique</button>
 
             <div id="fenetre-contact" popover>
-                <h2>Me contacter</h2>
-                <p>Entrez vos informations ainsi que votre message.</p>
+            <h2>Me contacter</h2>
+            <p>Entrez vos informations ainsi que votre message.</p>
+
+            <form id="formulaire-contact" action="https://formspree.io/f/xvkaevve" method="POST">
                 <label for="champ-nom">Nom :</label>
-                <input type="text" placeholder="Dupont" id="champ-nom" name="nom" maxlength="20">
+                <input type="text" placeholder="Votre nom" id="champ-nom" name="nom" maxlength="50" required>
+
                 <label for="champ-email">Mail :</label>
-                <input type="email" placeholder="Dupont@gmail.com" id="champ-email" name="email">
+                <input type="email" placeholder="Dupont@gmail.com" id="champ-email" name="email" required>
+
+                <label for="champ-objet">Objet :</label>
+                <input type="text" placeholder="Objet de votre message" id="champ-objet" name="_subject" maxlength="100">
+
                 <label for="champ-message">Message :</label>
-                <textarea id="champ-message" name="message" rows="5"></textarea> 
+                <textarea id="champ-message" name="message" rows="5"></textarea>
+
+                <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
                 <button type="submit" class="bouton-envoyer">Envoyer</button>
-            </div>
+                <p id="statut-formulaire" role="status"></p>
+            </form>
+        </div>
 
             <div id="fenetre-presentation" popover>
                 <h2>Présentation</h2>
                 <h3>Qui suis je ?</h3>
-                <p>Gosselin, Noé, BTS SIO, Option SLAM, Mon objectif : devenir un futur développeur web</p>
-                <h3>Pourquoi BTS SIO ?</h3>
-                <p>Au lycée, la spécialité NSI m'a fait découvrir le développement web et la programmation en Python. J'y ai réalisé plusieurs projets, comme un programme qui supprime les fonds verts, et j'ai pris beaucoup de plaisir à transformer une idée en quelque chose qui fonctionne.</p>
-                <p>Cette matière m'a énormément intéressé et j'ai rapidement eu envie d'en savoir plus. J'ai donc choisi le BTS SIO, option SLAM, pour approfondir la programmation, apprendre à concevoir des applications complètes et me former au métier de développeur web.</p>
+                <p>Gosselin Noé, étudiant en BTS SIO, option SLAM (Solutions Logicielles et Applications Métiers).</p>
+        
+                <h3>Pourquoi BTS SIO, option SLAM ?</h3>
+                <p>Au lycée, la spécialité NSI m'a fait découvrir le développement web et la programmation en Python. J'y ai réalisé plusieurs projets, comme un programme qui supprime les fonds verts, et j'ai pris beaucoup de plaisir à transformer une idée en quelque chose qui fonctionne. Cette matière m'a énormément intéressé et j'ai rapidement eu envie d'en savoir plus : j'ai donc choisi le BTS SIO.</p>
+                <p>J'ai ensuite retenu l'option SLAM, car c'est elle qui est centrée sur la conception et le développement d'applications et de sites web, ce qui correspond exactement à ce que j'aime faire. Elle me permet d'apprendre à concevoir une application complète, du besoin du client jusqu'à sa mise en service.</p>
+
+                <h3>Mon projet professionnel</h3>
+                <p>C'est pourquoi le métier de développeur web m'intéresse : il réunit ce qui me plaît dans la programmation, la création et la résolution de problèmes.</p>
+                <p>À l'issue du BTS, je souhaite approfondir mes connaissances, soit en poursuivant mes études, soit en entrant dans la vie active comme développeur.</p>
 
                 <h3>Mes passions dans la vie</h3>
 
@@ -87,6 +104,42 @@
                         <div class="texte-etape">
                             <h2>Études supérieures au lycée Dampierre</h2>
                             <p>Actuellement en formation BTS SIO, option SLAM</p>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="titre-section">Stages et expériences</h3>
+
+                <div class="bloc-parcours">
+                    <div class="etape-parcours">
+                        <div class="cercle-image">
+                            <img src="secours_populaire.jpg" alt="Secours Populaire">
+                        </div>
+                        <div class="texte-etape">
+                            <h4>Bénévole, Secours Populaire</h4>
+                            <p class="infos-etape">Juin 2024 · 2 semaines · Marly</p>
+                            <p>Accueil, écoute et orientation des bénéficiaires, gestion de la distribution et organisation logistique. Cette expérience m'a appris à écouter avec attention des personnes en difficulté et à leur répondre de manière adaptée, avec respect et bienveillance.</p>
+                        </div>
+                    </div>
+
+                    <div class="etape-parcours">
+                        <div class="cercle-image">
+                            <img src="omega.jpg" alt="OMEGA, Orchie">
+                        </div>
+                        <div class="texte-etape">
+                            <h4>Stage, Thanatopraxie</h4>
+                            <p class="infos-etape">Avril 2023 · 1 semaine · OMEGA, Orchie</p>
+                            <p>Découverte d'un environnement exigeant et rigoureux. Ce stage m'a appris le sens du respect et de la discrétion, et à rester sérieux et professionnel face à des situations délicates.</p>
+                        </div>
+                    </div>
+
+                    <div class="etape-parcours">
+                        <div class="cercle-image">
+                            <img src="maison_retraite.jpg" alt="Maison Rurale Pierre Cacheux, Sebourg">
+                        </div>
+                        <div class="texte-etape">
+                            <h4>Stage, Animateur en maison de retraite</h4>
+                            <p class="infos-etape">Mai 2022 · 4 jours · Maison Rurale Pierre Cacheux, Sebourg</p>
+                            <p>Développement du sens de l'écoute et de la prise d'initiative. Ce stage m'a permis de mieux comprendre les besoins de personnes ayant des difficultés.</p>
                         </div>
                     </div>
                 </div>
